@@ -1,0 +1,42 @@
+import pandas as pd
+import numpy as np
+df = pd.read_excel(r"C:\Users\RaJ\Desktop\lab\Placement_data_full_class.xlsx")
+df
+
+plt.plot(df['ssc_b'],df['salary'])
+# Adding Title to the Plot
+plt.title("Plot")
+# Setting the X and Y labels
+plt.xlabel('ssc_b')
+plt.ylabel('salary')
+plt.show()
+
+plt.scatter(df['ssc_b'],df['degree_t'])
+# Adding Title to the Plot
+plt.title("Scatter")
+# Setting the X and Y labels
+plt.xlabel('ssc_b')
+plt.ylabel('degree_t')
+plt.show()
+
+plt.bar(df['gender'],df['status'])
+# Adding Title to the Plot
+plt.title("Bar Graph")
+# Setting the X and Y labels
+plt.xlabel('gender')
+plt.ylabel('status')
+plt.show()
+
+plt.hist(df['gender'])
+# Adding Title to the Plot
+plt.title("Histo Gram")
+# Setting the X and Y labels
+plt.xlabel('gender')
+plt.show()
+
+plt.boxplot(df['degree_p'])
+# Adding Title to the Plot
+plt.title("Box Graph")
+# Setting the X and Y labels
+plt.xlabel('degree_p')
+plt.show()

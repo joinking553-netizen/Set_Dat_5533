@@ -1,0 +1,47 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+df = pd.read_csv(r"C:\Users\RaJ\Desktop\lab\StudentsPerformance.csv")
+df
+
+# Scatter plot with day against tip
+plt.plot(df['math score'])
+# Adding Title to the Plot
+plt.title("Plot")
+# Setting the X and Y labels
+plt.xlabel('math score')
+plt.ylabel('reading score')
+plt.show()
+
+# Scatter plot with day against tip
+plt.scatter(df['math score'],df['math score'])
+# Adding Title to the Plot
+plt.title("Scatter Plot")
+# Setting the X and Y labels
+plt.xlabel('math score')
+plt.ylabel('reading score')
+plt.show()
+
+# Scatter plot with day against tip
+plt.bar(df['math score'],df['gender'])
+# Adding Title to the Plot
+plt.title("Bar graph")
+# Setting the X and Y labels
+plt.xlabel('math score')
+plt.ylabel('gender')
+plt.show()
+
+# Scatter plot with day against tip
+plt.hist(df['math score'])
+# Adding Title to the Plot
+plt.title("Histo gram graph")
+# Setting the X and Y labels
+plt.xlabel('math score')
+plt.ylabel('gender')
+plt.show()
+
+# Scatter plot with day against tip
+plt.boxplot(df['math score'])
+# Adding Title to the Plot
+plt.title("Box graph")
+#
+plt.show()

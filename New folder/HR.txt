@@ -1,0 +1,71 @@
+import pandas as pd
+import numpy as np
+import seaborn as sns
+import matplotlib.pyplot as plt
+df = pd.read_csv(r"C:\Users\RaJ\Desktop\lab\HRDataset_v14.csv")
+df
+
+
+corr = df.corr(numeric_only=True)         # correlation of numeric columns
+sns.heatmap(corr, cmap="viridis")# plot heatmap
+plt.title("Correlation Matrix")
+plt.show()
+
+# Select numeric columns only
+num_df = df.select_dtypes(include=['int64', 'float64'])
+
+# Pick up to 50 numeric columns (if less than 10, it uses all)
+cols = num_df.columns[:10]
+
+# Create simple pairplot
+sns.pairplot(num_df[cols], diag_kind="kde")
+
+plt.show()
+
+
+
+plt.plot(df['EmpID'][:20],df['Salary'][:20])
+# Adding Title to the Plot
+plt.title("Plot")
+# Setting the X and Y labels
+plt.xlabel('EmpID')
+plt.ylabel('Salary')
+plt.show()
+
+b) Code for scatter Plot
+import pandas as pd
+import matplotlib.pyplot as plt
+# reading the database
+df = pd.read_csv("/content/human resources.csv")
+plt.scatter(df['MarriedID'],df['MaritalDesc'])
+# Adding Title to the Plot
+plt.title("Scatter")
+# Setting the X and Y labels
+plt.xlabel('MarriedID')
+plt.ylabel('MaritalDesc')
+plt.show()
+
+c) Code for Bar graph Diagram with data sets
+import pandas as pd
+import matplotlib.pyplot as plt
+# reading the database
+df = pd.read_csv("/content/human resources.csv")
+plt.bar(df['Department'],df['MaritalDesc'])
+# Adding Title to the Plot
+plt.title("Bar graph")
+# Setting the X and Y labels
+plt.xlabel('Department')
+plt.ylabel('MaritalDesc')
+plt.show()
+
+ Code for Histogram
+import pandas as pd
+import matplotlib.pyplot as plt
+# reading the database
+df = pd.read_csv("/content/human resources.csv")
+plt.hist(df['Department'])
+# Adding Title to the Plot
+plt.title("histogram")
+# Setting the X and Y labels
+plt.xlabel('Department')
+plt.show()

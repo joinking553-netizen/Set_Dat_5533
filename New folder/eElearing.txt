@@ -1,0 +1,20 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+import numpy as np
+import seaborn as sb
+df = pd.read_csv(r"C:\Users\RaJ\Desktop\lab\Elearning.csv")
+df
+
+df.columns
+
+ax=sb.barplot(y=df["total_posts"],x=df["timeonline"])
+
+ax=sb.swarmplot(x=df["helpful_post"])
+
+ax=sb.boxplot(x=df["amazing_post"])
+
+sb.kdeplot(y=df["confused_post"])
+
+first_5_columns=df.iloc[:,:5]
+print(first_5_columns)
+sb.pairplot(first_5_columns)
